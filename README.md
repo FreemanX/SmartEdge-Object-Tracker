@@ -1,5 +1,4 @@
 # SmartEdge Object Tracker    
-This is our term project for course `COMP6733 IoT Design Studio (22T3)` @ UNSW.
 
 ## Introduction   
 SmartEdge Tracker is a realtime GUI-based(touch monitor friendly) object tracking application developed for NVIDIA Jetson Nano. 
